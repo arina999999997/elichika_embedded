@@ -1,0 +1,2 @@
+@REM Replace this path to your clang++
+G:\android-ndk\toolchains\llvm\prebuilt\windows-x86_64\bin\aarch64-linux-android29-clang++ -std=c++17 -Wno-format-security -shared -landroid -llog -static-libstdc++ -fPIC main.cpp -o libUnpackElichika_JP.so && G:\android-ndk\toolchains\llvm\prebuilt\windows-x86_64\bin\aarch64-linux-android29-clang++ -DGLOBAL_VERSION -std=c++17 -Wno-format-security -shared -landroid -llog -static-libstdc++ -fPIC main.cpp -o libUnpackElichika_GL.so
